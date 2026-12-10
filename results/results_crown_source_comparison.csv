@@ -1,0 +1,5 @@
+source,matched,n_with_field_CD,r_vs_field,MAE,bias,sd_CD,sd_field,r_CD_DBH,DBH_R2
+CHM crowns (chosen),386,356,0.67,1.84,1.15,1.71,2.8,0.68,0.57
+RGB crowns (DeepForest),409,376,0.8,1.49,-1.13,1.52,2.74,0.81,0.74
+"CHM crowns, trees matched by both",308,285,0.67,1.73,0.96,1.71,2.85,0.72,0.62
+"RGB crowns, trees matched by both",308,285,0.81,1.61,-1.25,1.56,2.85,0.83,0.76

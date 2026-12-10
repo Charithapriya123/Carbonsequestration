@@ -1,0 +1,39 @@
+# Large raw datasets (exceeds GitHub 100 MB limit)
+datasets/
+
+# PDFs, Word documents, and presentation files
+*.pdf
+*.docx
+Major_Project_Presentation.*
+*.tex
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+
+# Report builders, draft diagram scripts, and local figure drafts
+build_*.py
+generate_*arch*.py
+generate_*flowchart*.py
+generate_*methodology*.py
+report_figures_bw/
+/fig3_1_architecture.png
+Segmentanytree.png.jpg
+
+# Drafts, scratch notes, and review notebooks
+*.drawio
+*.txt
+sample-pythonvscode.py
+guide_review_notebook*.ipynb
+
+# Python & Jupyter cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db

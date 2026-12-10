@@ -1,0 +1,16 @@
+subset,comparison,R2_from,R2_to,dR2,pct_R2,rRMSE_from,rRMSE_to
+All species,MS vs L (Base features),0.489,0.619,0.13,26.6,81.1,69.6
+All species,L: +VI vs Base,0.489,0.502,0.013,2.7,81.1,79.9
+All species,L: +VI vs VI only,0.46,0.502,0.041,9.0,83.0,79.9
+All species,MS: +VI vs Base,0.619,0.603,-0.016,-2.5,69.6,71.2
+All species,MS: +VI vs VI only,0.56,0.603,0.044,7.8,74.9,71.2
+Longleaf pine,MS vs L (Base features),0.67,0.819,0.149,22.3,62.6,47.0
+Longleaf pine,L: +VI vs Base,0.67,0.668,-0.002,-0.3,62.6,63.3
+Longleaf pine,L: +VI vs VI only,0.596,0.668,0.072,12.1,68.8,63.3
+Longleaf pine,MS: +VI vs Base,0.819,0.773,-0.046,-5.6,47.0,52.2
+Longleaf pine,MS: +VI vs VI only,0.654,0.773,0.119,18.1,63.4,52.2
+Turkey oak,MS vs L (Base features),-0.065,0.205,0.27,412.3,58.8,52.6
+Turkey oak,L: +VI vs Base,-0.065,-0.08,-0.014,-21.6,58.8,60.0
+Turkey oak,L: +VI vs VI only,-0.241,-0.08,0.162,67.0,69.8,60.0
+Turkey oak,MS: +VI vs Base,0.205,0.16,-0.045,-21.9,52.6,55.8
+Turkey oak,MS: +VI vs VI only,0.215,0.16,-0.055,-25.6,53.7,55.8

@@ -1,0 +1,11 @@
+feature_set,model,R2,spearman
+S0 stem canopy height only,Ridge,0.365,0.68
+S0 stem canopy height only,RandomForest,0.242,0.61
+S1 crown structure,Ridge,0.295,0.64
+S1 crown structure,RandomForest,0.276,0.58
+S2 spectral change,Ridge,-0.1,-0.12
+S2 spectral change,RandomForest,-0.207,-0.1
+S3 stem + crown structure,Ridge,0.342,0.65
+S3 stem + crown structure,RandomForest,0.213,0.57
+S4 everything,Ridge,0.387,0.65
+S4 everything,RandomForest,0.33,0.63

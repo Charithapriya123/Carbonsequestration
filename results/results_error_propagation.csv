@@ -1,0 +1,16 @@
+experiment,level,indirect_R2,indirect_rho,direct_R2,direct_rho
+flight bias (m),0.0,0.09,0.494,0.141,0.471
+flight bias (m),0.25,0.115,0.504,0.139,0.472
+flight bias (m),0.5,0.101,0.512,0.135,0.47
+flight bias (m),1.0,-0.048,0.507,0.12,0.466
+flight bias (m),2.0,-0.815,0.496,0.065,0.462
+random noise SD (m),0.0,0.09,0.494,0.141,0.471
+random noise SD (m),0.25,0.054,0.466,0.138,0.474
+random noise SD (m),0.5,-0.021,0.419,0.134,0.47
+random noise SD (m),1.0,-0.265,0.307,0.118,0.46
+random noise SD (m),2.0,-0.984,0.166,0.064,0.427
+share of trees mismatched,0.0,0.09,0.494,0.141,0.471
+share of trees mismatched,0.05,0.001,0.473,0.134,0.466
+share of trees mismatched,0.1,-0.207,0.437,0.104,0.455
+share of trees mismatched,0.2,-0.404,0.386,0.068,0.444
+share of trees mismatched,0.4,-0.986,0.307,-0.024,0.419
